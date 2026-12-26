@@ -1,0 +1,43 @@
+================================================================================
+GOOGLE PLAY CONSOLE — STORE LISTING TEXTS (DAWNDEALS.UK)
+================================================================================
+
+--- ENGLISH (en-GB) — Primary Language ---
+App Name (max 30 chars):
+DawnDeals.uk — UK Grocery Deals
+
+Short Description (max 80 chars):
+Compare 16 UK supermarkets, Clubcard offers, live price radar & Smart Split.
+
+Full Description (max 4000 chars):
+Save money on your weekly UK grocery shop with DawnDeals.uk — your real-time supermarket deals radar and smart basket comparator.
+
+Key Features:
+• 16 Major UK Grocery Chains: Tesco, Sainsbury's, Asda, Aldi, Lidl, Morrisons, Waitrose, Co-op, M&S Food, Iceland, B&M, Home Bargains, Superdrug, Farmfoods, Heron Foods, and Nisa.
+• Clubcard & Loyalty Offers: Quickly filter loyalty discounts including Tesco Clubcard Price, Nectar Price, Lidl Plus, More Card, Co-op Member, and more.
+• Smart Basket & Smart Split: Compare your shopping list across supermarkets to see the single cheapest store or the optimal multi-store split.
+• Price Drop Alerts: Add discounted or regular-price items to your list and get notified when another UK chain offers a cheaper price.
+• 6 Languages: English, Polish, Russian, Lithuanian, Latvian, and Romanian.
+• Light & Dark Mode: Comfortable shopping list interface day and night.
+
+Category: Shopping
+Tags: Shopping, Deals, Grocery, Supermarket, Price Comparison
+
+--------------------------------------------------------------------------------
+
+--- РУССКИЙ (ru-RU) ---
+Название (до 30 символов):
+DawnDeals.uk — Скидки UK
+
+Краткое описание (до 80 символов):
+Сравнение 16 супермаркетов UK, акции Clubcard, радар скидок и умная корзина.
+
+Полное описание:
+Экономьте на покупках в Великобритании с DawnDeals.uk — радаром скидок и сравнением цен по 16 продуктовым сетям UK (Tesco, Sainsbury's, Asda, Aldi, Lidl, Morrisons, Waitrose, Co-op, M&S Food, Iceland, B&M, Home Bargains, Superdrug, Farmfoods, Heron Foods, Nisa).
+
+Основные возможности:
+• Поддержка карт лояльности (Clubcard, Nectar, Lidl Plus, More Card, Co-op Member).
+• Умный поиск товаров со скидкой и без — добавляйте обычные продукты в список в ожидании акции.
+• Авто-алерты снижения цен для вашей корзины.
+• Режим «Умный сплит» и сравнение 2–4 магазинов лицом к лицу.
+• 6 языков интерфейса (EN, RU, PL, LT, LV, RO) и переключение светлой/тёмной темы.
